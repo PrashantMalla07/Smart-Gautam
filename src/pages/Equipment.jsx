@@ -1,0 +1,5 @@
+import { ArrowRight, Boxes } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import { equipment } from '../data/equipment.js';
+import { EquipmentCard, Eyebrow } from '../components/CatalogCards.jsx';
+export function EquipmentIndex(){return <><section className="page-hero"><div className="container page-hero-row"><div><Eyebrow>Browse equipment</Eyebrow><h1>Find parts by the machine you run.</h1><p>Choose an equipment type to explore its brand list and parts catalogue groups.</p></div><div className="page-stat"><b>07</b><span>Equipment types</span></div></div></section><section className="section"><div className="container"><div className="equipment-grid">{equipment.map((item,index)=><EquipmentCard key={item.slug} item={item} index={index}/>)}</div><Link className="fast-stock-banner" to="/fast-moving-parts"><span><Boxes size={23}/></span><div><b>Common fast-moving spare parts</b><small>Browse service and maintenance part examples used across equipment types.</small></div><ArrowRight size={19}/></Link></div></section></>;}
