@@ -89,3 +89,10 @@
 .brand-country{font-size:12px}
 @media(max-width:620px){.brand-country{font-size:10px}}
 
+
+/* Use the supplied company wordmark in the header and footer. */
+.site-header .wordmark{width:238px;min-width:238px;flex:none}
+.brand-logo{display:block;width:100%;height:auto}
+.footer .brand-logo{width:235px;background:#fff}
+@media(max-width:1050px){.desktop-nav{display:none}.mobile-menu-button{display:grid;place-items:center}.nav-row{gap:12px}.nav-tools{margin-left:auto}}
+@media(max-width:620px){.site-header .wordmark{width:178px;min-width:178px}.footer .brand-logo{width:min(230px,100%)}}
